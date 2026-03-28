@@ -1,0 +1,158 @@
+{
+  "metadata": {
+    "description": "AI 影片生成平台能力雷達圖評分（1-10）",
+    "updated": "2026-03-29",
+    "dimensions": [
+      "visual_quality — 畫質與視覺保真度",
+      "physics_realism — 物理模擬真實感",
+      "audio — 音頻能力（原生音訊、音效、語音）",
+      "controllability — 可控性（分鏡、角色一致性、參數調節）",
+      "api_maturity — API 成熟度（文件、SDK、穩定性）",
+      "value — 性價比（免費額度、定價合理性）",
+      "character_consistency — 角色一致性（跨片段維持角色外觀/聲音）"
+    ],
+    "scoring_basis": "基於官方文件、第三方評測、社群反饋綜合評估。10 為業界最佳，5 為中等水準。"
+  },
+  "platforms": {
+    "sora_2": {
+      "display_name": "Sora 2",
+      "status": "deprecated_2026-09-24",
+      "scores": {
+        "visual_quality": 8,
+        "physics_realism": 9,
+        "audio": 7,
+        "controllability": 6,
+        "api_maturity": 7,
+        "value": 5,
+        "character_consistency": 7
+      },
+      "notes": "物理模擬頂尖但即將停用；Characters 功能限非真人"
+    },
+    "kling_3_0": {
+      "display_name": "Kling 3.0",
+      "status": "active",
+      "scores": {
+        "visual_quality": 8,
+        "physics_realism": 7,
+        "audio": 9,
+        "controllability": 10,
+        "api_maturity": 6,
+        "value": 6,
+        "character_consistency": 9
+      },
+      "notes": "多鏡頭分鏡 AI Director 業界領先；視覺+聲音雙綁定；定價透明度不足"
+    },
+    "veo_3_1": {
+      "display_name": "Veo 3.1",
+      "status": "active",
+      "scores": {
+        "visual_quality": 10,
+        "physics_realism": 8,
+        "audio": 8,
+        "controllability": 7,
+        "api_maturity": 9,
+        "value": 7,
+        "character_consistency": 7
+      },
+      "notes": "唯一原生 4K；MovieGenBench T2V #1；多接入點（Gemini/Vertex AI/Flow）"
+    },
+    "runway_gen4_5": {
+      "display_name": "Runway Gen-4.5",
+      "status": "active",
+      "scores": {
+        "visual_quality": 9,
+        "physics_realism": 7,
+        "audio": 3,
+        "controllability": 7,
+        "api_maturity": 8,
+        "value": 5,
+        "character_consistency": 8
+      },
+      "notes": "視覺保真度頂尖；Act-Two 表演捕捉；無原生音訊是最大短板"
+    },
+    "seedance_jimeng": {
+      "display_name": "即夢 AI (Seedance)",
+      "status": "active",
+      "scores": {
+        "visual_quality": 7,
+        "physics_realism": 6,
+        "audio": 7,
+        "controllability": 6,
+        "api_maturity": 5,
+        "value": 7,
+        "character_consistency": 7
+      },
+      "notes": "數字人 API 具差異化；主要面向中國市場；國際 API 不成熟"
+    },
+    "pika_2_5": {
+      "display_name": "Pika 2.5",
+      "status": "active",
+      "scores": {
+        "visual_quality": 7,
+        "physics_realism": 6,
+        "audio": 7,
+        "controllability": 8,
+        "api_maturity": 6,
+        "value": 8,
+        "character_consistency": 5
+      },
+      "notes": "獨特功能矩陣（Scenes/Swaps/Twists）；入門價親民；Basic 僅 480p"
+    },
+    "hailuo_2_3": {
+      "display_name": "Hailuo AI 2.3",
+      "status": "active",
+      "scores": {
+        "visual_quality": 6,
+        "physics_realism": 5,
+        "audio": 3,
+        "controllability": 4,
+        "api_maturity": 5,
+        "value": 7,
+        "character_consistency": 4
+      },
+      "notes": "性價比導向；解析度和時長受限；全模態生態系是差異點"
+    },
+    "grok_imagine": {
+      "display_name": "Grok Imagine Video",
+      "status": "active",
+      "scores": {
+        "visual_quality": 6,
+        "physics_realism": 5,
+        "audio": 2,
+        "controllability": 7,
+        "api_maturity": 7,
+        "value": 6,
+        "character_consistency": 8
+      },
+      "notes": "完整 API（T2V/I2V/V2V/Extend）；Reference Images 最多 7 張；720p 上限"
+    },
+    "luma_ray3_14": {
+      "display_name": "Luma Ray3.14",
+      "status": "active",
+      "scores": {
+        "visual_quality": 8,
+        "physics_realism": 7,
+        "audio": 7,
+        "controllability": 7,
+        "api_maturity": 7,
+        "value": 8,
+        "character_consistency": 7
+      },
+      "notes": "業界首個推理型影片模型；原生 1080p 且 3x 低成本；UNI-1 統一模型"
+    },
+    "wan_2_1": {
+      "display_name": "Wan 2.1",
+      "status": "active",
+      "scores": {
+        "visual_quality": 7,
+        "physics_realism": 6,
+        "audio": 4,
+        "controllability": 8,
+        "api_maturity": 6,
+        "value": 10,
+        "character_consistency": 5
+      },
+      "notes": "完全開源免費 Apache 2.0；業界首個中英文影片內文字渲染；需自備 GPU"
+    }
+  }
+}
